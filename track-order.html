@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f2">
+    <meta name="description" content="Look up your GreenNest demo order and view its illustrative delivery route.">
+    <title>Track your order — GreenNest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="track-order.css">
+  </head>
+  <body class="tracking-page">
+    <header class="site-header tracking-header">
+      <a class="brand" href="index.html" aria-label="GreenNest home"><span class="brand-mark">✿</span> GreenNest</a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html" aria-current="page">Shop</a>
+        <a href="care.html">Plant Care</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions"><a class="button button-small" href="shop.html">Back to shop <span aria-hidden="true">↗</span></a></div>
+    </header>
+
+    <main>
+      <section class="tracking-hero">
+        <div class="tracking-container">
+          <div class="tracking-breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="shop.html">Shop</a><span aria-hidden="true">/</span><span>Track order</span></div>
+          <p class="eyebrow">A little peace of mind</p>
+          <h1>Track your order.</h1>
+          <p>Enter the order number and email from checkout to look up a GreenNest demo order.</p>
+        </div>
+      </section>
+
+      <section class="tracking-container tracking-main">
+        <div class="tracking-grid">
+          <section class="lookup-card" aria-labelledby="lookup-title">
+            <p class="eyebrow">Order lookup</p>
+            <h2 id="lookup-title">Find your order</h2>
+            <p class="lookup-intro">Your order number is created when you complete a demo sale in the shop.</p>
+            <form id="tracking-form" class="tracking-form">
+              <div class="tracking-field">
+                <label for="tracking-order-number">Order number</label>
+                <input id="tracking-order-number" name="order-number" type="text" placeholder="GN-..." autocomplete="off" required>
+              </div>
+              <div class="tracking-field">
+                <label for="tracking-email">Email used at checkout</label>
+                <input id="tracking-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+              </div>
+              <button class="button" type="submit">Find my order <span aria-hidden="true">↗</span></button>
+            </form>
+            <p class="tracking-status" id="tracking-status" role="status" aria-live="polite"></p>
+            <div class="tracking-result" id="tracking-result" aria-live="polite" hidden></div>
+            <p class="local-data-note">Demo tracking only. Orders are saved in this browser and can’t be looked up on another device. No real payment, address, carrier, or live shipment data is connected.</p>
+          </section>
+
+          <section class="map-card" aria-labelledby="map-heading">
+            <div class="map-heading">
+              <div><p class="eyebrow">Delivery map</p><h2 id="map-heading">A greener route home</h2></div>
+              <span class="map-label">Illustration</span>
+            </div>
+            <div class="map-frame">
+              <svg class="route-map" viewBox="0 0 760 410" role="img" aria-labelledby="map-title map-description">
+                <title id="map-title">Illustrative GreenNest delivery route</title>
+                <desc id="map-description">A decorative map showing a sample route from a plant nursery to a home. It does not show real locations or package movements.</desc>
+                <rect width="760" height="410" fill="#eef2e9"/>
+                <path d="M-20 76 C120 102 172 64 292 86 S500 124 780 62" fill="none" stroke="#fff" stroke-width="31"/>
+                <path d="M-20 76 C120 102 172 64 292 86 S500 124 780 62" fill="none" stroke="#dce4d9" stroke-width="2"/>
+                <path d="M-15 328 C132 276 240 350 365 314 S590 264 780 315" fill="none" stroke="#fff" stroke-width="35"/>
+                <path d="M-15 328 C132 276 240 350 365 314 S590 264 780 315" fill="none" stroke="#dce4d9" stroke-width="2"/>
+                <path d="M136 -20 C118 82 182 148 146 238 S130 345 174 430" fill="none" stroke="#fff" stroke-width="29"/>
+                <path d="M136 -20 C118 82 182 148 146 238 S130 345 174 430" fill="none" stroke="#dce4d9" stroke-width="2"/>
+                <path d="M590 -20 C544 68 578 152 536 222 S518 337 576 430" fill="none" stroke="#fff" stroke-width="33"/>
+                <path d="M590 -20 C544 68 578 152 536 222 S518 337 576 430" fill="none" stroke="#dce4d9" stroke-width="2"/>
+                <path d="M241 180 C284 126 365 135 390 176 C418 223 392 273 337 275 C285 277 213 233 241 180Z" fill="#d9e8d2"/>
+                <path d="M618 130 C659 112 704 134 708 170 C712 201 681 223 646 210 C609 196 587 151 618 130Z" fill="#d9e8d2"/>
+                <g fill="#e1e8dc">
+                  <rect x="208" y="25" width="70" height="30" rx="5"/><rect x="323" y="28" width="96" height="35" rx="5"/>
+                  <rect x="448" y="31" width="62" height="28" rx="5"/><rect x="215" y="310" width="84" height="29" rx="5"/>
+                  <rect x="315" y="342" width="72" height="24" rx="5"/><rect x="421" y="334" width="78" height="34" rx="5"/>
+                  <rect x="636" y="263" width="83" height="29" rx="5"/><rect x="27" y="141" width="67" height="34" rx="5"/>
+                </g>
+                <g fill="#9aa897" font-family="Arial, sans-serif" font-size="12">
+                  <text x="281" y="114">Garden Lane</text><text x="413" y="298">Leaf Street</text><text x="625" y="111">Greenway</text>
+                </g>
+                <path d="M94 258 C178 198 220 219 289 228 S397 245 456 186 S554 137 651 155" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round"/>
+                <path d="M94 258 C178 198 220 219 289 228 S397 245 456 186 S554 137 651 155" fill="none" stroke="#54835b" stroke-width="5" stroke-dasharray="2 12" stroke-linecap="round"/>
+                <circle cx="94" cy="258" r="17" fill="#174b38" stroke="#fff" stroke-width="5"/>
+                <path d="M94 250 C90 250 87 253 87 257 C87 262 94 269 94 269 C94 269 101 262 101 257 C101 253 98 250 94 250Z" fill="#fff"/>
+                <circle cx="651" cy="155" r="17" fill="#d3a250" stroke="#fff" stroke-width="5"/>
+                <path d="M644 151 L651 145 L658 151 L658 162 L644 162Z" fill="#fff"/>
+                <rect x="40" y="286" width="114" height="27" rx="13" fill="#fff"/>
+                <text x="53" y="304" fill="#355b3d" font-family="Arial, sans-serif" font-size="11" font-weight="700">Nursery</text>
+                <rect x="596" y="183" width="118" height="27" rx="13" fill="#fff"/>
+                <text x="610" y="201" fill="#76541e" font-family="Arial, sans-serif" font-size="11" font-weight="700">Your home</text>
+              </svg>
+            </div>
+            <div class="map-legend"><span><i class="legend-nursery"></i>Sample dispatch point</span><span><i class="legend-home"></i>Sample destination</span></div>
+            <p class="map-disclaimer">Illustrative route only — it is not based on your address or a live delivery location.</p>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer tracking-footer">
+      <div class="footer-main">
+        <div class="footer-brand"><a class="brand brand-light" href="index.html"><span class="brand-mark">✿</span> GreenNest</a><p>Bringing a little more green into every home. Thoughtfully grown, hand-picked plants — delivered with love.</p><h3>Let’s connect</h3><div class="social-links"><a href="contact.html" aria-label="Instagram">ig</a><a href="contact.html" aria-label="Pinterest">p</a><a href="contact.html" aria-label="Facebook">f</a></div></div>
+        <div><h3>Quick links</h3><a href="shop.html">Shop all plants</a><a href="care.html">Plant care</a><a href="about.html">Our story</a><a href="contact.html">Get in touch</a></div>
+        <div><h3>Customer care</h3><a href="contact.html#faq">FAQs</a><a href="contact.html#returns">Shipping & returns</a><a href="track-order.html">Track your order</a><a href="contact.html#contact-form">Privacy questions</a></div>
+        <div><h3>GreenNest notes</h3><p>Plant care tips, new arrivals, and little reasons to smile — straight to your inbox.</p><a class="footer-cta" href="index.html#contact">Join the newsletter ↗</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2025 GreenNest. All rights reserved.</span><span>Made for plant people, with love <i>♥</i></span></div>
+    </footer>
+
+    <script src="order-store.js"></script>
+    <script src="track-order.js"></script>
+  </body>
+</html>

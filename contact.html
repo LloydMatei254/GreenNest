@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f2">
+    <meta name="description" content="Get in touch with GreenNest for plant-care and order questions.">
+    <title>Contact GreenNest — we're here to help</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pages.css">
+  </head>
+  <body>
+    <header class="site-header page-header">
+      <a class="brand" href="index.html" aria-label="GreenNest home"><span class="brand-mark">✿</span> GreenNest</a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="care.html">Plant Care</a><a href="about.html">About</a><a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <div class="header-actions"><a class="button button-small" href="#contact-form">Get in touch <span aria-hidden="true">↓</span></a></div>
+    </header>
+
+    <main>
+      <section class="contact-hero">
+        <div class="page-container">
+          <p class="eyebrow">People who love plants, here to help</p>
+          <h1>Let’s talk plants.</h1>
+          <p>Need help choosing a plant, have a question about care, or looking for an update on an order? Choose a topic below and tell us a little more.</p>
+        </div>
+      </section>
+
+      <section class="page-section">
+        <div class="page-container contact-layout">
+          <section class="contact-form-card contact-anchor" id="contact-form" aria-labelledby="contact-form-title">
+            <h2 id="contact-form-title">Send us a note</h2>
+            <p>Tell us what you need and we’ll point you in the right direction.</p>
+            <form class="contact-form" id="contact-form-element">
+              <div class="contact-field">
+                <label for="contact-name">Your name</label>
+                <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Name" required>
+              </div>
+              <div class="contact-field">
+                <label for="contact-email">Email address</label>
+                <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+              </div>
+              <div class="contact-field contact-field-full">
+                <label for="contact-topic">What can we help with?</label>
+                <select id="contact-topic" name="topic" required>
+                  <option value="" disabled selected>Select a topic</option>
+                  <option>Plant care</option>
+                  <option>Choosing a plant</option>
+                  <option>Existing order</option>
+                  <option>Shipping or returns</option>
+                  <option>Something else</option>
+                </select>
+              </div>
+              <div class="contact-field contact-field-full">
+                <label for="contact-message">Your message</label>
+                <textarea id="contact-message" name="message" placeholder="How can we help?" required></textarea>
+              </div>
+              <button class="button" type="submit">Send a message <span aria-hidden="true">↗</span></button>
+              <p class="form-disclaimer">Demo form only — messages are not delivered or stored.</p>
+            </form>
+            <p class="contact-status" id="contact-status" role="status" aria-live="polite"></p>
+          </section>
+
+          <aside class="contact-help-card" aria-label="Ways we can help">
+            <h2>Here for your green days</h2>
+            <p>Find a quick starting point below. For order-specific help, include your order details in your message.</p>
+            <div class="help-option">
+              <span aria-hidden="true">✿</span>
+              <div><h3>Plant care questions</h3><p>Check light, watering, and growing tips in our <a href="care.html">plant care guide</a>.</p></div>
+            </div>
+            <div class="help-option contact-anchor" id="order-help">
+              <span aria-hidden="true">♧</span>
+              <div><h3>Order support</h3><p>Look up a demo order on the <a href="track-order.html">order tracking page</a>. It is saved only in the browser used at checkout.</p></div>
+            </div>
+            <div class="help-option">
+              <span aria-hidden="true">↶</span>
+              <div><h3 id="returns">Shipping & returns</h3><p>See common delivery and return questions in our <a href="#faq">FAQs</a>. GreenNest offers hassle-free returns within 30 days.</p></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="page-section page-section-soft" id="faq">
+        <div class="page-container">
+          <div class="page-section-heading">
+            <p class="eyebrow">Good to know</p>
+            <h2>Frequently asked questions</h2>
+            <p>Some quick answers to help you feel at home with GreenNest.</p>
+          </div>
+          <div class="contact-faq">
+            <details><summary>How do I find the right plant for my home?</summary><p>Think about the light in the spot you have in mind and how much care you want to take on. Browse the <a href="shop.html">shop</a> by care level, then read the individual plant details before choosing.</p></details>
+            <details><summary>How do I get help with an existing order?</summary><p>Use the contact form and choose “Existing order.” Include your order number and a short description of what you need help with. This demo form does not deliver messages.</p></details>
+            <details><summary>What if my plant arrives in poor condition?</summary><p>We want your plant to arrive happy. Use the contact form to describe the issue and include your order information so the team can help.</p></details>
+            <details><summary>Can I return an item?</summary><p>GreenNest offers hassle-free returns within 30 days. Contact the team with your order details for help with a return.</p></details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer page-footer">
+      <div class="footer-main">
+        <div class="footer-brand"><a class="brand brand-light" href="index.html"><span class="brand-mark">✿</span> GreenNest</a><p>Bringing a little more green into every home. Thoughtfully grown, hand-picked plants — delivered with love.</p><h3>Let’s connect</h3><div class="social-links"><a href="contact.html" aria-label="Instagram">ig</a><a href="contact.html" aria-label="Pinterest">p</a><a href="contact.html" aria-label="Facebook">f</a></div></div>
+        <div><h3>Quick links</h3><a href="shop.html">Shop all plants</a><a href="care.html">Plant care</a><a href="about.html">Our story</a><a href="contact.html">Get in touch</a></div>
+        <div><h3>Customer care</h3><a href="#faq">FAQs</a><a href="#returns">Shipping & returns</a><a href="track-order.html">Track your order</a><a href="#contact-form">Privacy questions</a></div>
+        <div><h3>GreenNest notes</h3><p>Plant care tips, new arrivals, and little reasons to smile — straight to your inbox.</p><a class="footer-cta" href="index.html#contact">Join the newsletter ↗</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2025 GreenNest. All rights reserved.</span><span>Made for plant people, with love <i>♥</i></span></div>
+    </footer>
+    <script src="pages.js"></script>
+  </body>
+</html>
